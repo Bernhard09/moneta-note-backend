@@ -1,0 +1,9 @@
+fastapi>=0.135
+fastapi[standard]>=0.135
+uvicorn>=0.42.0
+sqlalchemy>=2.0.48
+pydantic>=2.12.5
+pydantic-settings
+alembic>=1.18.4
+python-dotenv
+psycopg2-binary #postgresql driver
