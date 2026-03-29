@@ -4,11 +4,13 @@ from sqlalchemy import text
 
 from app.db.database import get_db, engine, Base
 from app.models import note
-
+from app.routers import note
 # create all table registered in Base
-Base.metadata.create_all(bind=engine)
+# Base.metadata.create_all(bind=engine)
 
-app = FastAPI()
+app = FastAPI(title="Moneta Note")
+
+app.include_router(note.router)
 
 @app.get("/")
 async def root():
